@@ -1,0 +1,12 @@
+{
+  "name": "voxel-coaster-kit",
+  "version": "0.1.0",
+  "description": "Procedural voxel roller-coaster track + voxel modelling kit with Minecraft Bedrock add-on export",
+  "type": "module",
+  "scripts": {
+    "build-sample": "node cli/build-sample.mjs",
+    "serve": "node cli/serve.mjs",
+    "test": "node --test test/"
+  },
+  "license": "MIT"
+}
